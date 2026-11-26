@@ -1,0 +1,19 @@
+{
+  "name": "magpie-ablesci",
+  "version": "0.1.0",
+  "description": "本机闭源文献获取与科研通插件：付费墙论文全文获取、文献求助、Elsevier补充材料、多账号与积分统计。",
+  "license": "MIT",
+  "repository": {"type": "git", "url": "git+https://github.com/hututu001/magpie-ablesci.git"},
+  "type": "module",
+  "main": "index.mjs",
+  "files": ["index.mjs", "serve.mjs", "lib", "page", "ui", "skills", "README.md", "LICENSE", "THIRD_PARTY_NOTICES.md"],
+  "scripts": {"start": "node serve.mjs", "test": "node --test test/*.test.mjs"},
+  "engines": {"node": ">=22", "magpie": ">=0.1.4572"},
+  "dependencies": {"cheerio": "^1.1.2", "tough-cookie": "^6.0.0", "undici": "^7.16.0", "pdfjs-dist": "^5.4.394"},
+  "keywords": ["magpie-plugin", "magpie-tools", "ablesci", "mcp", "literature"],
+  "magpie": {
+    "name": "科研通", "summary": {"zh": "遇到闭源付费墙论文时自动尝试仓储稿、Sci-Hub 与科研通求助并下载阅读；支持爱思唯尔补充材料、多账号与积分管理。"},
+    "page": {"title": "科研通", "file": "page/index.html", "icon": "page/icon.svg", "service": {"port": 3496, "option": "port"}},
+    "permissions": [], "options": {"port": 3496}
+  }
+}
